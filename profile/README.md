@@ -27,6 +27,9 @@ Reliable scrapers and ingestion jobs that pull, clean, and normalize data from a
 **OLAP pipeline engineering**
 Go-based pipelines that consolidate MySQL, Postgres, Mongo, APIs, and more into DuckDB for analytics that stay fast as data grows.
 
+**LLM fine-tuning datasets**
+We collect your data, explore it for quality and coverage, and shape it into a clean, structured dataset ready for fine-tuning.
+
 ## Stack — Any source. One fast layer.
 
 MySQL, PostgreSQL, MongoDB, REST APIs, Google Analytics, Google Sheets — whatever you already run on. Go handles ingestion and scheduling; we consolidate everything into one fast analytical layer, so your dashboards stay quick no matter how many systems feed them.
@@ -56,3 +59,4 @@ Every dashboard we ship can be paired with a natural-language layer on top of yo
 3. **Pipeline design** — We design the transformation, storage, and query layer around your actual data volume.
 4. **Build & ship** — Working dashboards and reports, iterated with you in short cycles.
 5. **Handoff & support** — Documented, maintainable systems — plus ongoing support if you want it.
+
